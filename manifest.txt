@@ -1,5 +1,6 @@
 site/.nojekyll
 site/404.html
+site/CNAME
 site/assets/brand/redfrogblack-logo.png
 site/assets/frogs/coral_fullbody.png
 site/assets/frogs/coral_fullbody@2x.png
@@ -25,4 +26,5 @@ site/index.html
 site/pricing.html
 site/privacy.html
 site/style.css
+site/support.html
 site/terms.html
