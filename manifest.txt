@@ -22,6 +22,7 @@ site/assets/frogs/sunset_fullbody.png
 site/assets/frogs/sunset_fullbody@2x.png
 site/assets/frogs/winter_frost_fullbody.png
 site/assets/frogs/winter_frost_fullbody@2x.png
+site/favicon.ico
 site/favicon.svg
 site/index.html
 site/pricing.html
